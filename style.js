@@ -1,4 +1,4 @@
-// script.js
+
 
 const buttons = document.querySelectorAll('.rps-button');
 const resultDiv = document.getElementById('result');
@@ -25,11 +25,11 @@ function getResult(playerChoice, computerChoice) {
 function showSticker(result) {
     let stickerImage = '';
     if (result === 'You Win!') {
-        stickerImage = '/Users/apurvapalwe/Desktop/AP coding/RockPaperScissor/ok-got-it.gif'; // Path to your win sticker
+        stickerImage = 'images/ok-got-it.gif'; // Path to your win sticker
     } else if (result === 'You Lose!') {
-        stickerImage = '/Users/apurvapalwe/Desktop/AP coding/RockPaperScissor/cats-sad.gif'; // Path to your lose sticker
+        stickerImage = 'images/cats-sad.gif'; // Path to your lose sticker
     } else {
-        stickerImage = '/Users/apurvapalwe/Desktop/AP coding/RockPaperScissor/oof-cony-and-brown.gif'; // No sticker for a draw
+        stickerImage = 'images/oof-cony-and-brown.gif'; // No sticker for a draw
     }
     stickerDiv.innerHTML = stickerImage ? `<img src="${stickerImage}" alt="Sticker">` : '';
 }
